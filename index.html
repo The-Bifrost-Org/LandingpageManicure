@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Maria Isabelle · Nail Studio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div class="header-inner">
+                <div class="logo">Maria<span>·</span>Isabelle</div>
+                <a href="#agendar" class="nav-pill">Agendar Agora</a>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-avatar-wrap fade-up">
+                    <img
+                        src="/img/img_perfil.jpg"
+                        alt="Maria Isabelle"
+                        class="hero-avatar"
+                    />
+                    <span class="hero-badge">✦ Nail Artist</span>
+                </div>
+                <h1 class="fade-up fade-up-1">
+                    Suas unhas <em>merecem arte.</em>
+                </h1>
+                <p class="fade-up fade-up-2">
+                    Beleza, sofisticação e resistência para as suas mãos.
+                    Descubra a experiência de um atendimento premium e tenha
+                    unhas perfeitas por muito mais tempo.
+                </p>
+                <div class="hero-cta-group fade-up fade-up-3">
+                    <a href="#agendar" class="btn-primary"
+                        >✦ Agendar meu horário</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="promo-banner" onclick="selecionarCombo()">
+                <div class="promo-icon">🎁</div>
+                <div class="promo-text">
+                    <h3>Combo Especial</h3>
+                    <p>Alongamento + Pé e Mão · Toque para escolher</p>
+                </div>
+                <div class="promo-price" id="promo-price-btn">R$ 150</div>
+            </div>
+        </div>
+
+        <div class="divider" style="margin-top: 28px"></div>
+
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tag">Catálogo</span>
+                    <h2 class="section-title">Escolha seu <em>serviço</em></h2>
+                </div>
+                <div class="services-grid" id="services-grid"></div>
+                <div class="total-bar" id="total-bar" style="display: none">
+                    <span>Total selecionado</span>
+                    <strong id="total-val">R$ 0,00</strong>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="diff-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tag">Por que eu?</span>
+                    <h2 class="section-title" style="margin-bottom: 0">
+                        O que me <em>diferencia</em>
+                    </h2>
+                </div>
+            </div>
+            <div class="diff-grid-centered">
+                <div class="diff-card">
+                    <div class="diff-icon">💎</div>
+                    <div class="diff-title">Materiais Premium</div>
+                    <div class="diff-desc">
+                        Géis e esmaltes certificados de alta durabilidade
+                    </div>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-icon">🕐</div>
+                    <div class="diff-title">Pontualidade</div>
+                    <div class="diff-desc">
+                        Horário confirmado, sem esperas desnecessárias
+                    </div>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-icon">🌸</div>
+                    <div class="diff-title">Ambiente Aconchegante</div>
+                    <div class="diff-desc">
+                        Espaço clean, higienizado e super confortável
+                    </div>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-icon">📲</div>
+                    <div class="diff-title">Agendamento Fácil</div>
+                    <div class="diff-desc">
+                        Confirme direto pelo WhatsApp em segundos
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tag">Portfólio</span>
+                    <h2 class="section-title">Trabalhos <em>recentes</em></h2>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item tall">
+                        <img src="/img/img_portifolio.jpg" alt="Unhas mão" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio2.jpg" alt="Unhas pé" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio3.jpg" alt="Nail art" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio4.jpg" alt="Alongamento" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio5.jpg" alt="Manutenção" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio6.jpg" alt="Manutenção" />
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="/img/img_portifolio7.jpg" alt="Manutenção" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="tag">Depoimentos</span>
+                    <h2 class="section-title">
+                        O que dizem <em>minhas clientes</em>
+                    </h2>
+                </div>
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-track testi-track">
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Amei demais! As unhas ficaram perfeitas,
+                                duraram muito e ela é super atenciosa. Não troco
+                                por nada!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏻</div>
+                            <div>
+                                <div class="testi-name">Ana Carolina</div>
+                                <div class="testi-info">Alongamento em Gel</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Fiz o Combo Especial e saí apaixonada! O
+                                atendimento é incrível, super cuidadosa com cada
+                                detalhe."
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏽</div>
+                            <div>
+                                <div class="testi-name">Juliana M.</div>
+                                <div class="testi-info">Combo Especial</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Lugar limpinho, pontual e as unhas ficam lindas
+                                por semanas. Indico pra todo mundo!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏾</div>
+                            <div>
+                                <div class="testi-name">Fernanda L.</div>
+                                <div class="testi-info">Pé e Mão</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Minha primeira vez fazendo banho de gel e o
+                                resultado foi super natural. Recomendo de olhos
+                                fechados!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏼</div>
+                            <div>
+                                <div class="testi-name">Camila Silva</div>
+                                <div class="testi-info">Banho de Gel</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Profissional impecável. O capricho na
+                                esmaltação e a durabilidade dos produtos são
+                                fora do comum."
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏽</div>
+                            <div>
+                                <div class="testi-name">Beatriz T.</div>
+                                <div class="testi-info">Manicure Simples</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Amei demais! As unhas ficaram perfeitas,
+                                duraram muito e ela é super atenciosa. Não troco
+                                por nada!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏻</div>
+                            <div>
+                                <div class="testi-name">Ana Carolina</div>
+                                <div class="testi-info">Alongamento em Gel</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Fiz o Combo Especial e saí apaixonada! O
+                                atendimento é incrível, super cuidadosa com cada
+                                detalhe."
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏽</div>
+                            <div>
+                                <div class="testi-name">Juliana M.</div>
+                                <div class="testi-info">Combo Especial</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Lugar limpinho, pontual e as unhas ficam lindas
+                                por semanas. Indico pra todo mundo!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏾</div>
+                            <div>
+                                <div class="testi-name">Fernanda L.</div>
+                                <div class="testi-info">Pé e Mão</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Minha primeira vez fazendo banho de gel e o
+                                resultado foi super natural. Recomendo de olhos
+                                fechados!"
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏼</div>
+                            <div>
+                                <div class="testi-name">Camila Silva</div>
+                                <div class="testi-info">Banho de Gel</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-card">
+                        <div>
+                            <div class="testi-stars">★★★★★</div>
+                            <p class="testi-text">
+                                "Profissional impecável. O capricho na
+                                esmaltação e a durabilidade dos produtos são
+                                fora do comum."
+                            </p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="testi-avatar">👩🏽</div>
+                            <div>
+                                <div class="testi-name">Beatriz T.</div>
+                                <div class="testi-info">Manicure Simples</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="schedule-section" id="agendar">
+            <div class="container">
+                <div class="schedule-card">
+                    <div class="schedule-top">
+                        <h3>Agendar Horário</h3>
+                        <p>
+                            Preencha abaixo e confirme pelo WhatsApp em segundos
+                            ✨
+                        </p>
+                    </div>
+                    <div class="schedule-body">
+                        <div
+                            class="selected-service-preview empty"
+                            id="srv-preview"
+                        >
+                            <span class="name" id="preview-name"
+                                >Nenhum serviço selecionado</span
+                            >
+                            <span class="price" id="preview-price"></span>
+                        </div>
+
+                        <div class="field-group">
+                            <label class="field-label" for="input-nome"
+                                >Seu nome</label
+                            >
+                            <input
+                                type="text"
+                                id="input-nome"
+                                class="field-input"
+                                placeholder="Como prefere ser chamada?"
+                            />
+                        </div>
+
+                        <div class="field-group">
+                            <label class="field-label" for="input-data"
+                                >Data do agendamento</label
+                            >
+                            <input
+                                type="date"
+                                id="input-data"
+                                class="field-input"
+                                onchange="gerarHorarios()"
+                            />
+                        </div>
+
+                        <div class="field-group">
+                            <label class="field-label" for="horarios-grid"
+                                >Horário disponível</label
+                            >
+                            <div class="horarios-grid" id="horarios-grid">
+                                <div class="horarios-placeholder">
+                                    Selecione uma data acima 📅
+                                </div>
+                            </div>
+                        </div>
+
+                        <button
+                            class="btn-confirmar"
+                            id="btn-confirmar"
+                            onclick="confirmarWhatsApp()"
+                            disabled
+                        >
+                            <svg
+                                width="20"
+                                height="20"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                                />
+                                <path
+                                    d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.122 1.522 5.862L.057 23.704a.5.5 0 0 0 .612.612l5.842-1.465A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 0 1-5.003-1.367l-.357-.213-3.708.929.946-3.619-.233-.371A9.787 9.787 0 0 1 2.182 12C2.182 6.578 6.578 2.182 12 2.182S21.818 6.578 21.818 12 17.422 21.818 12 21.818z"
+                                />
+                            </svg>
+                            Confirmar via WhatsApp
+                        </button>
+                        <p class="field-note">
+                            🔒 Você será redirecionada para o WhatsApp para
+                            confirmar
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-logo">Maria<span>·</span>Isabelle</div>
+            <p>
+                Rua Capitão Fernandes Martins · Batatais, SP <br />
+                Seg–Sáb · 9h às 19h
+            </p>
+            <div class="footer-links">
+                <a href="https://wa.me/5516993093015" class="footer-link">
+                    <img
+                        src="/img/img_logowhatsapp.png"
+                        alt="WhatsApp"
+                        class="footer-icon"
+                    />
+                    WhatsApp
+                </a>
+
+                <a
+                    href="https://www.instagram.com/taislaunhas/"
+                    class="footer-link"
+                >
+                    <img
+                        src="/img/img_logoinstagram.png"
+                        alt="Instagram"
+                        class="footer-icon"
+                    />
+                    Instagram
+                </a>
+            </div>
+            <p class="footer-copy">
+                © 2025 Maria Isabelle Nail Studio · Todos os direitos reservados
+            </p>
+        </footer>
+
+        <div class="floating-bar hidden" id="floating-bar">
+            <div class="floating-bar-inner">
+                <div class="floating-bar-text">
+                    <small>Serviço selecionado</small>
+                    <strong id="fb-name">—</strong>
+                </div>
+                <button class="floating-bar-btn" onclick="scrollParaAgendar()">
+                    Agendar ↓
+                </button>
+            </div>
+        </div>
+
+        <script src="script.js" charset="UTF-8"></script>
+    </body>
+</html>
